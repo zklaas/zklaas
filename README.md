@@ -428,6 +428,42 @@ No git? (the first `git` command offers to install Apple's command-line tools: a
 
 </details>
 
+### FamilyShrub
+
+A family tree that keeps **birth, adoptive, step and foster families separately tracked**. Each child has its own relation to *each* parent, so someone with a birth father and an adoptive father has both fathers' sides in full. Each relative is labelled with the side they come through ("adoptive grandfather", "half-brother", "first cousin — via birth father").
+
+**Licence:** GPL-3.0-or-later · **Source:** [github.com/zklaas/familyshrub](https://github.com/zklaas/familyshrub) · **Runs on:** Windows, macOS
+
+**AI:** Does not connect to any AI system.
+
+<details><summary>Install on Windows at the command line (from the source code)</summary>
+
+Type these into **PowerShell**: open the Start menu, type *PowerShell* and press Enter (Windows 11's *Terminal* opens PowerShell too; the Command Prompt also works). The installer needs Python first: `winget install --id Python.Python.3.13 -e --scope user`.
+
+```
+git clone https://github.com/zklaas/familyshrub.git
+cd familyshrub
+powershell -ExecutionPolicy Bypass -File install.ps1
+```
+
+No git? (`git` needs Git for Windows: `winget install --id Git.Git -e`) On the GitHub page click **Code > Download ZIP** and unpack it (the folder is called `familyshrub-main`); open PowerShell there (type *powershell* in File Explorer's address bar and press Enter), and skip the first two lines above.
+
+</details>
+
+<details><summary>Install on macOS at the command line (from the source code)</summary>
+
+Type these into **Terminal** (Applications > Utilities > Terminal, or press ⌘-Space and type *Terminal*). The installer needs Python first: `brew install python@3.13` (https://brew.sh), or the installer from python.org.
+
+```
+git clone https://github.com/zklaas/familyshrub.git
+cd familyshrub
+bash install-macos.sh
+```
+
+No git? (the first `git` command offers to install Apple's command-line tools: accept) On the GitHub page click **Code > Download ZIP** and unpack it (the folder is called `familyshrub-main`); open Terminal there (type `cd `, drag the folder onto the Terminal window, press Return), and skip the first two lines above.
+
+</details>
+
 ### Quizboard
 
 A 6 × 6 board of point values, questions and answers, read from an Excel workbook. Six column topics run across the top; under each topic, six tiles show their points, 1 to 6 going down.
