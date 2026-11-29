@@ -432,9 +432,24 @@ No git? (the first `git` command offers to install Apple's command-line tools: a
 
 A family tree that keeps **birth, adoptive, step and foster families separately tracked**. Each child has its own relation to *each* parent, so someone with a birth father and an adoptive father has both fathers' sides in full. Each relative is labelled with the side they come through ("adoptive grandfather", "half-brother", "first cousin — via birth father").
 
-**Licence:** GPL-3.0-or-later · **Source:** [github.com/zklaas/familyshrub](https://github.com/zklaas/familyshrub) · **Runs on:** Windows, macOS
+**Licence:** GPL-3.0-or-later · **Source:** [github.com/zklaas/familyshrub](https://github.com/zklaas/familyshrub) · **Runs on:** Linux, Windows, macOS
 
-**AI:** Does not connect to any AI system.
+**AI:** Runs without AI; an optional part connects to Claude.
+
+<details><summary>Install on Linux at the command line (from the source code)</summary>
+
+Type these into a **terminal** (in most file managers: right-click inside a folder > *Open in Terminal*).
+
+```
+git clone https://github.com/zklaas/familyshrub.git
+cd familyshrub
+python3 -m pip install --user PyQt6   # or your distribution's packages
+python3 familyshrub.py
+```
+
+No git? On the GitHub page click **Code > Download ZIP** and unpack it (the folder is called `familyshrub-main`); open a terminal there, and skip the first two lines above.
+
+</details>
 
 <details><summary>Install on Windows at the command line (from the source code)</summary>
 
