@@ -1,6 +1,6 @@
 # Software by Zachary Klaas
 
-Open-source software made by Zachary Klaas with Claude, an artificial intelligence system made by Anthropic. Each program carries an open-source licence with an AI disclosure.
+Open-source, vibe-coded software: made by Zachary Klaas with Claude, an artificial intelligence system made by Anthropic, writing the code. Each program carries an open-source licence with an AI disclosure. The programs themselves are not AI; "Connects to an AI service" says whether one contacts an AI service while it runs.
 
 ## Programs
 
@@ -12,7 +12,9 @@ A card game of **Attack, Decay, Sustain and Release**, played against the comput
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Windows installer (.exe)](https://github.com/zklaas/adsr/releases/latest/download/ADSR-Setup-Windows.exe) · [macOS app (.dmg)](https://github.com/zklaas/adsr/releases/latest/download/ADSR-macOS.dmg) · [Linux app (.AppImage)](https://github.com/zklaas/adsr/releases/latest/download/ADSR-Linux-x86_64.AppImage)
 
-**AI:** Does not connect to any AI system.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** No.
 
 Or install from the source code, at the command line:
 
@@ -73,7 +75,9 @@ Tests strategies for the **iterated prisoner's dilemma**, after Robert Axelrod's
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Windows installer (.exe)](https://github.com/zklaas/axelrod/releases/latest/download/Axelrod-Setup-Windows.exe) · [macOS app (.dmg)](https://github.com/zklaas/axelrod/releases/latest/download/Axelrod-macOS.dmg) · [Linux app (.AppImage)](https://github.com/zklaas/axelrod/releases/latest/download/Axelrod-Linux-x86_64.AppImage)
 
-**AI:** Does not connect to any AI system.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** No.
 
 Or install from the source code, at the command line:
 
@@ -128,7 +132,9 @@ A PyQt6 desk for Major League batter, pitcher and team numbers. Pick a team, the
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Windows installer (.exe)](https://github.com/zklaas/ballsheet/releases/latest/download/BallSheet-Setup-Windows.exe) · [macOS app (.dmg)](https://github.com/zklaas/ballsheet/releases/latest/download/BallSheet-macOS.dmg) · [Linux app (.AppImage)](https://github.com/zklaas/ballsheet/releases/latest/download/BallSheet-Linux-x86_64.AppImage)
 
-**AI:** Does not connect to any AI system.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** No.
 
 Or install from the source code, at the command line:
 
@@ -183,7 +189,9 @@ One-person multitrack video. Record yourself into one inset of a screen layout, 
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Windows installer (.exe)](https://github.com/zklaas/boxapella/releases/latest/download/Boxapella-Setup-Windows.exe) · [macOS app (.dmg)](https://github.com/zklaas/boxapella/releases/latest/download/Boxapella-macOS.dmg) · [Linux app (.AppImage)](https://github.com/zklaas/boxapella/releases/latest/download/Boxapella-Linux-x86_64.AppImage)
 
-**AI:** Does not connect to any AI system.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** No.
 
 Or install from the source code, at the command line:
 
@@ -238,7 +246,9 @@ A balance-of-power simulation. The world is made of **Regions** held by **Groups
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Windows installer (.exe)](https://github.com/zklaas/brink/releases/latest/download/Brink-Setup-Windows.exe) · [macOS app (.dmg)](https://github.com/zklaas/brink/releases/latest/download/Brink-macOS.dmg) · [Linux app (.AppImage)](https://github.com/zklaas/brink/releases/latest/download/Brink-Linux-x86_64.AppImage)
 
-**AI:** Does not connect to any AI system.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** No.
 
 Or install from the source code, at the command line:
 
@@ -293,7 +303,9 @@ A hyperspace platformer: ChumpMan is stranded in an 11-dimensional space, but yo
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Windows installer (.exe)](https://github.com/zklaas/chumpman11d/releases/latest/download/ChumpMan11D-Setup-Windows.exe) · [macOS app (.dmg)](https://github.com/zklaas/chumpman11d/releases/latest/download/ChumpMan11D-macOS.dmg) · [Linux app (.AppImage)](https://github.com/zklaas/chumpman11d/releases/latest/download/ChumpMan11D-Linux-x86_64.AppImage)
 
-**AI:** Does not connect to any AI system.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** No.
 
 Or install from the source code, at the command line:
 
@@ -354,7 +366,9 @@ Ready-to-run downloads (executable programs), with nothing else to install:
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Linux app (.AppImage)](https://github.com/zklaas/classifier/releases/latest/download/Classifier-Linux-x86_64.AppImage)
 
-**AI:** Runs without AI; an optional part connects to Claude.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** Only an optional part does, to Claude; the rest works without it.
 
 Or install from the source code, at the command line:
 
@@ -381,7 +395,9 @@ Read your own Facebook posts as a diary. FacebookDiary opens the archive Faceboo
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Windows installer (.exe)](https://github.com/zklaas/facebookdiary/releases/latest/download/FacebookDiary-Setup-Windows.exe) · [macOS app (.dmg)](https://github.com/zklaas/facebookdiary/releases/latest/download/FacebookDiary-macOS.dmg) · [Linux app (.AppImage)](https://github.com/zklaas/facebookdiary/releases/latest/download/FacebookDiary-Linux-x86_64.AppImage)
 
-**AI:** Does not connect to any AI system.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** No.
 
 Or install from the source code, at the command line:
 
@@ -434,7 +450,9 @@ A family tree that keeps **birth, adoptive, step and foster families separately 
 
 **Licence:** GPL-3.0-or-later · **Source:** [github.com/zklaas/familyshrub](https://github.com/zklaas/familyshrub) · **Runs on:** Linux, Windows, macOS
 
-**AI:** Runs without AI; an optional part connects to Claude.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** Only an optional part does, to Claude; the rest works without it.
 
 <details><summary>Install on Linux at the command line (from the source code)</summary>
 
@@ -487,7 +505,9 @@ A 6 × 6 board of point values, questions and answers, read from an Excel workbo
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Windows installer (.exe)](https://github.com/zklaas/quizboard/releases/latest/download/Quizboard-Setup-Windows.exe) · [macOS app (.dmg)](https://github.com/zklaas/quizboard/releases/latest/download/Quizboard-macOS.dmg) · [Linux app (.AppImage)](https://github.com/zklaas/quizboard/releases/latest/download/Quizboard-Linux-x86_64.AppImage)
 
-**AI:** Does not connect to any AI system.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** No.
 
 Or install from the source code, at the command line:
 
@@ -542,7 +562,9 @@ Reshape a voice recording across the range of human voices: pitch, vocal-tract l
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Windows installer (.exe)](https://github.com/zklaas/vocalfry/releases/latest/download/VocalFry-Setup-Windows.exe) · [macOS app (.dmg)](https://github.com/zklaas/vocalfry/releases/latest/download/VocalFry-macOS.dmg) · [Linux app (.AppImage)](https://github.com/zklaas/vocalfry/releases/latest/download/VocalFry-Linux-x86_64.AppImage)
 
-**AI:** Does not connect to any AI system.
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** No.
 
 Or install from the source code, at the command line:
 
