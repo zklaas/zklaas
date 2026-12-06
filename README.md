@@ -512,13 +512,13 @@ No git? (the first `git` command offers to install Apple's command-line tools: a
 
 ### FamilyShrub
 
-A family tree that keeps **birth, adoptive, step and foster families separately tracked**: each child has its own relation to *each* parent. Its optional **Research with Claude** has the AI research a person and find new family members for the tree, with sources, for you to review before anything is added. Without it, FamilyShrub shows the people already researched and in your tree (entered by hand, or imported from WikiTree or another GEDCOM file). Research with Claude runs on Linux, Windows (Docker Desktop, which needs WSL2) and macOS.
+A family tree that keeps **birth, adoptive, step and foster families separately tracked**. Each child has its own relation to *each* parent, so someone with a birth father and an adoptive father has both fathers' sides in full. Research with Claude now runs on Linux, Windows and macOS: its locked-down claude-docker container works with Docker Desktop on Windows (which needs WSL2) and macOS.
 
 **Licence:** GPL-3.0-or-later · **Source:** [github.com/zklaas/familyshrub](https://github.com/zklaas/familyshrub) · **Runs on:** Linux, Windows, macOS
 
 **Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
 
-**Connects to an AI service:** Only an optional part does, to Claude; the rest works without it.
+**Connects to an AI service:** Only an optional part does, to Claude (it researches new members for your family tree; without it, FamilyShrub shows the people already researched); the rest works without it.
 
 <details><summary>Install on Linux at the command line (from the source code)</summary>
 
