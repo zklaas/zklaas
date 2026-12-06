@@ -446,7 +446,7 @@ No git? (the first `git` command offers to install Apple's command-line tools: a
 
 ### FamilyShrub
 
-A family tree that keeps **birth, adoptive, step and foster families separately tracked**. Each child has its own relation to *each* parent, so someone with a birth father and an adoptive father has both fathers' sides in full. Each relative is labelled with the side they come through ("adoptive grandfather", "half-brother", "first cousin — via birth father").
+A family tree that keeps **birth, adoptive, step and foster families separately tracked**. Each child has its own relation to *each* parent, so someone with a birth father and an adoptive father has both fathers' sides in full. Research with Claude now runs on Linux, Windows and macOS: its locked-down claude-docker container works with Docker Desktop on Windows (which needs WSL2) and macOS.
 
 **Licence:** GPL-3.0-or-later · **Source:** [github.com/zklaas/familyshrub](https://github.com/zklaas/familyshrub) · **Runs on:** Linux, Windows, macOS
 
