@@ -415,6 +415,44 @@ No git? (the first `git` command offers to install Apple's command-line tools: a
 
 </details>
 
+### Code Explainer
+
+Read an application's code on the left, with Claude's explanation of it on the right. It runs on Linux, Windows and macOS: the claude-docker container Claude explains code in now works with Docker Desktop on Windows (which needs WSL2) and macOS.
+
+**Licence:** GPL-3.0-or-later · **Source:** [github.com/zklaas/codeexplainer](https://github.com/zklaas/codeexplainer) · **Runs on:** Windows, macOS
+
+**Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code.
+
+**Connects to an AI service:** Only an optional part does, to Claude (Creates the code explanations instead of just using already created explanations.); the rest works without it.
+
+<details><summary>Install on Windows at the command line (from the source code)</summary>
+
+Type these into **PowerShell**: open the Start menu, type *PowerShell* and press Enter (Windows 11's *Terminal* opens PowerShell too; the Command Prompt also works). The installer needs Python first: `winget install --id Python.Python.3.13 -e --scope user`.
+
+```
+git clone https://github.com/zklaas/codeexplainer.git
+cd codeexplainer
+powershell -ExecutionPolicy Bypass -File install.ps1
+```
+
+No git? (`git` needs Git for Windows: `winget install --id Git.Git -e`) On the GitHub page click **Code > Download ZIP** and unpack it (the folder is called `codeexplainer-main`); open PowerShell there (type *powershell* in File Explorer's address bar and press Enter), and skip the first two lines above.
+
+</details>
+
+<details><summary>Install on macOS at the command line (from the source code)</summary>
+
+Type these into **Terminal** (Applications > Utilities > Terminal, or press ⌘-Space and type *Terminal*). The installer needs Python first: `brew install python@3.13` (https://brew.sh), or the installer from python.org.
+
+```
+git clone https://github.com/zklaas/codeexplainer.git
+cd codeexplainer
+bash install-macos.sh
+```
+
+No git? (the first `git` command offers to install Apple's command-line tools: accept) On the GitHub page click **Code > Download ZIP** and unpack it (the folder is called `codeexplainer-main`); open Terminal there (type `cd `, drag the folder onto the Terminal window, press Return), and skip the first two lines above.
+
+</details>
+
 ### FacebookDiary
 
 Read your own Facebook posts as a diary. FacebookDiary opens the archive Facebook gives you with *Download your information* and lets you browse your posts, comments and replies day by day and hour by hour, by date range, by topic, or by any words in them. Photos show with their posts, and videos play in their own window.
