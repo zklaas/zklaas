@@ -360,9 +360,9 @@ No git? (the first `git` command offers to install Apple's command-line tools: a
 
 ### Classifier
 
-Ready-to-run downloads (executable programs), with nothing else to install:
+A tool for developers that sorts software into Development Groups, clears it for an open-source licence and keeps GitHub in line. It runs on Linux, Windows and macOS: the claude-docker container behind *Review with Claude* now works with Docker Desktop on Windows (which needs WSL2) and macOS.
 
-**Licence:** GPL-3.0-or-later · **Source:** [github.com/zklaas/classifier](https://github.com/zklaas/classifier) · **Runs on:** Linux
+**Licence:** GPL-3.0-or-later · **Source:** [github.com/zklaas/classifier](https://github.com/zklaas/classifier) · **Runs on:** Linux, Windows, macOS
 
 **Download the program** (executable: double-click to install and run, nothing else needed): [Linux app (.AppImage)](https://github.com/zklaas/classifier/releases/latest/download/Classifier-Linux-x86_64.AppImage)
 
@@ -384,6 +384,34 @@ bash install.sh
 ```
 
 No git? On the GitHub page click **Code > Download ZIP** and unpack it (the folder is called `classifier-main`); open a terminal there, and skip the first two lines above.
+
+</details>
+
+<details><summary>Install on Windows at the command line (from the source code)</summary>
+
+Type these into **PowerShell**: open the Start menu, type *PowerShell* and press Enter (Windows 11's *Terminal* opens PowerShell too; the Command Prompt also works). The installer needs Python first: `winget install --id Python.Python.3.13 -e --scope user`.
+
+```
+git clone https://github.com/zklaas/classifier.git
+cd classifier
+powershell -ExecutionPolicy Bypass -File install.ps1
+```
+
+No git? (`git` needs Git for Windows: `winget install --id Git.Git -e`) On the GitHub page click **Code > Download ZIP** and unpack it (the folder is called `classifier-main`); open PowerShell there (type *powershell* in File Explorer's address bar and press Enter), and skip the first two lines above.
+
+</details>
+
+<details><summary>Install on macOS at the command line (from the source code)</summary>
+
+Type these into **Terminal** (Applications > Utilities > Terminal, or press ⌘-Space and type *Terminal*). The installer needs Python first: `brew install python@3.13` (https://brew.sh), or the installer from python.org.
+
+```
+git clone https://github.com/zklaas/classifier.git
+cd classifier
+bash install-macos.sh
+```
+
+No git? (the first `git` command offers to install Apple's command-line tools: accept) On the GitHub page click **Code > Download ZIP** and unpack it (the folder is called `classifier-main`); open Terminal there (type `cd `, drag the folder onto the Terminal window, press Return), and skip the first two lines above.
 
 </details>
 
